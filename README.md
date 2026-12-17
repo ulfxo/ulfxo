@@ -5,11 +5,7 @@ Mainly using Rust
 
 ---
 
-### 🛠️ Languages and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,arch,vscode,git,github&theme=dark" />
-</p>
 
 ---
 
