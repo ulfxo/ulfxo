@@ -1,26 +1,24 @@
-## 👋 Mohamed Gamil
-
-![Role](https://img.shields.io/badge/Systems_%26_Algorithms-Developer-2f81f7?style=flat-square&labelColor=1e1e2e)
-
-I build fast, minimal tools and dive deep into how systems actually work. Most of my time goes into writing Rust, solving algorithmic problems in Python, and tweaking my Arch Linux setup.
-
-<p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOW&style=for-the-badge&color=007ec6&labelColor=1e1e2e" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=STARS&style=for-the-badge&color=4c1&labelColor=1e1e2e" alt="GitHub Stars" />
-  </a>
-  <a href="https://x.com/mvvvvvg">
-    <img src="https://img.shields.io/badge/X-@mvvvvvg-black?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-  </a>
-</p>
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,cpp,py,linux,arch,vscode,git,github,bash&theme=dark" />
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=A6E3A1&center=true&vCenter=true&width=435&lines=mohamed+gamil;rust+%2F+python+%2F+arch" alt="Header" />
+</div>
 
 <br/>
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,arch,vscode,git,github&theme=dark" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=0d1117"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=0d1117"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://x.com/mvvvvvg">
+    <img src="https://img.shields.io/badge/X-@mvvvvvg-11111b?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</div>
