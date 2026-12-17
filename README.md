@@ -1,8 +1,8 @@
 ### Mohamed Gamil
 
-Mainly using Rust these days. Also into Python & Arch Linux.
+Mainly using Rust these days. Also into Python & Arch Linux
 
-[X](https://x.com/mvvvvvg) · [GitHub](https://github.com/YOUR_USERNAME)
+[X](https://x.com/mvgamil) 
 
 ---
 
