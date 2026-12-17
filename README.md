@@ -2,11 +2,10 @@
 
 Mainly using Rust these days. Also into Python & Arch Linux.
 
-[X](https://x.com/mvvvvvg) · [GitHub](https://github.com/ulfxo)
 
 ---
 
-### Stack
+### 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,arch,vscode,git,github&theme=dark" />
