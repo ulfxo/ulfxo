@@ -1,8 +1,3 @@
-## 👋 Mohamed Gamil
-
-`Self-taught Developer • Systems & Algorithms Enthusiast`
-
-I'm a developer and high school student from Egypt building cool stuff, solving algorithmic problems, and diving deep into low-level systems. Currently spending an hour a day learning Rust from the ground up while preparing to tackle C++ and OOP next. Most of my time is spent customizing Arch Linux (Hyprland), solving LeetCode in Python, and keeping things minimal and fast.
 
 <p align="left">
   <a href="https://github.com/YOUR_USERNAME">
