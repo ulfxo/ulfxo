@@ -1,24 +1,20 @@
-## 👋 Mohamed Gamil
+### Mohamed Gamil
 
-Developer • Systems & Algorithms Enthusiast
+Mainly using Rust these days. Also into Python & Arch Linux.
 
+[X](https://x.com/mvvvvvg) · [GitHub](https://github.com/YOUR_USERNAME)
 
-<p align="left">
-  
-  </a>
-  </a>
-  <a href="mailto:mvgamil@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+---
 
-<br/>
-
-### 🛠️ Languages and Tools
+### Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,cpp,py,linux,arch,vscode,git,github,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,arch,vscode,git,github&theme=dark" />
 </p>
 
-<br/>
+### Stats
 
+<p align="left">
+  <img height="145" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" />
+  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" />
+</p>
