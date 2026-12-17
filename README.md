@@ -5,7 +5,7 @@ Mainly using Rust these days. Also into Python & Arch Linux.
 
 ---
 
-### 
+### 🛠️ Languages and Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,arch,vscode,git,github&theme=dark" />
