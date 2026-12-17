@@ -1,6 +1,6 @@
 ### Mohamed Gamil
 
-Mainly using Rust these days. Also into Python & Arch Linux.
+Mainly using Rust 
 
 
 ---
